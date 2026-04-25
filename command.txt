@@ -1,0 +1,9 @@
+npm init -y
+npm install express
+npm install -D typescript tsx @types/express @types/node
+npx tsc --init
+
+
+run
+
+npm run dev
